@@ -7,6 +7,38 @@ Repositório de iniciação científica voltado para dinâmica computacional, si
 
 ---
 
+## Available studies / Estudos disponíveis
+
+| Study | Status |
+|---|---|
+| [Simple harmonic oscillator](Simple%20Harmonic%20Oscillator/Simple%20Harmonic%20Oscillator.py) | Python simulation and visualization |
+| [ODE solver comparison](Simple%20Harmonic%20Oscillator/SHO%20Differential%20Equation%20Solvers.py) | Analytical reference, Euler–Richardson, RK4, Velocity Verlet and predictor–corrector |
+| [Numerical method examples](Library/ODE%20Methods%20Explained/) | Individual educational implementations |
+| Damped and forced oscillators | Placeholder files; not yet implemented |
+
+### Quick start / Execução
+
+Run from a local desktop with a graphical Matplotlib backend:
+
+```bash
+git clone https://github.com/Pedro-fcosta/Computational-Modeling-and-Simulation-of-Dynamical-Systems.git
+cd Computational-Modeling-and-Simulation-of-Dynamical-Systems
+python -m venv .venv
+# Activate the environment for your operating system.
+python -m pip install -r requirements.txt
+python "Simple Harmonic Oscillator/SHO Differential Equation Solvers.py"
+```
+
+The interactive oscillator can also be launched with:
+
+```bash
+python "Simple Harmonic Oscillator/Simple Harmonic Oscillator.py"
+```
+
+These are educational scripts, not a validated general-purpose simulation library.
+
+---
+
 ## English
 
 This repository contains the development of an undergraduate research project focused on the computational modeling and simulation of dynamical systems using Python.
@@ -92,38 +124,7 @@ This structure makes the repository easier to organize, document, and expand as 
 
 ### How to Run
 
-1. Clone this repository:
-
-```bash
-git clone https://github.com/Pedro-fcosta/Computational-Modeling-and-Simulation-of-Dynamical-Systems
-```
-
-2. Access the project folder:
-
-```bash
-cd your-repository
-```
-
-3. Enter the folder of the desired project:
-
-```bash
-cd simple-harmonic-oscillator
-```
-
-4. Install the required libraries:
-
-```bash
-pip install numpy matplotlib scipy
-```
-
-If the project uses a graphical interface, Tkinter may also be required.
-In many Python installations, Tkinter is already included by default.
-
-5. Run the Python file:
-
-```bash
-python main.py
-```
+See the quick start above for commands matching the actual repository paths.
 
 ### Academic Context
 
@@ -228,38 +229,7 @@ Essa estrutura facilita a organização, a documentação e a expansão do repos
 
 ### Como Executar
 
-1. Clone este repositório:
-
-```bash
-git clone https://github.com/Pedro-fcosta/Computational-Modeling-and-Simulation-of-Dynamical-Systems
-```
-
-2. Acesse a pasta do repositório:
-
-```bash
-cd seu-repositorio
-```
-
-3. Entre na pasta do projeto desejado:
-
-```bash
-cd simple-harmonic-oscillator
-```
-
-4. Instale as bibliotecas necessárias:
-
-```bash
-pip install numpy matplotlib scipy
-```
-
-Caso o projeto utilize interface gráfica, o Tkinter também pode ser necessário.
-Em muitas instalações do Python, o Tkinter já vem incluído por padrão.
-
-5. Execute o arquivo Python:
-
-```bash
-python main.py
-```
+Use os comandos da seção Execução acima, que correspondem aos caminhos reais do repositório.
 
 ### Contexto Acadêmico
 
@@ -277,4 +247,3 @@ Este repositório faz parte de uma iniciativa de iniciação científica relacio
 
 Projeto em desenvolvimento.
 
-```
